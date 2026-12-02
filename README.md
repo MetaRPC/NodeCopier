@@ -32,6 +32,14 @@ Every SDK call sends `ApiKey` (`apikey` in gRPC metadata). The gRPC body also ca
 
 ## Plan an MT4 or MT5 copier integration
 
+**New offline example:** compare exported symbol names without credentials or npm dependencies:
+
+```bash
+node examples/symbol-preflight.cjs examples/symbols.demo.json
+```
+
+The worksheet flags ambiguous suffixes and missing names; it does not select mappings or place trades. Walkthrough: [English](docs/symbol-preflight.md) · [Español](docs/symbol-preflight-es.md) · [Português](docs/symbol-preflight-pt.md).
+
 Use these free resources before connecting disposable demo accounts:
 
 - [Choose your setup and review service costs](https://mrpc.pro/start/copier?lang=en&utm_source=github&utm_medium=referral&utm_campaign=copier_sdk_setup_nov17&utm_content=nodecopier_readme_setup) — compare the control-panel workflow with SDK integration. Hosted terminals and running copiers are billed separately, including on broker demo accounts.

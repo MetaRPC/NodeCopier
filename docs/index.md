@@ -52,6 +52,8 @@ const { CopierService } = require('../dist');
 
 ## Plan an MT4 or MT5 copier integration
 
+Try the dependency-free [symbol preflight example](symbol-preflight.md) before connecting accounts. It compares exported names and highlights ambiguous suffixes without making API calls. Walkthroughs are also available in [Español](symbol-preflight-es.md) and [Português](symbol-preflight-pt.md).
+
 Use these free resources before connecting disposable demo accounts:
 
 - [Choose your setup and review service costs](https://mrpc.pro/start/copier?lang=en&utm_source=github&utm_medium=referral&utm_campaign=copier_sdk_setup_nov17&utm_content=nodecopier_docs_setup) — compare the control-panel workflow with SDK integration. Hosted terminals and running copiers are billed separately, including on broker demo accounts.
