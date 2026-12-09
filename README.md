@@ -43,6 +43,16 @@ These tools do not place trades or connect your accounts. MetaRPC provides devel
 
 ## Demo workflow and troubleshooting
 
+### Offline JavaScript ticket-precision check
+
+After the source installation above, run `node examples/exact-ticket-logs.js`.
+The [complete example](examples/exact-ticket-logs.js) sends a fixture through a
+loopback WebSocket and the actual SDK parser. It demonstrates why `JSON.parse`
+can round a large unquoted broker ticket, and verifies that the SDK preserves
+nested tickets as strings while volumes remain numbers. Its `ticketText` helper
+rejects unsafe JavaScript numbers rather than pretending to recover lost digits.
+No real credentials, MetaRPC requests or broker trades are used.
+
 Start with the read-only example above, then use disposable demo accounts for a copying test. The [lifecycle recipes](https://metarpc.github.io/NodeCopier/recipes/) show the SDK workflow; [position sizing](https://metarpc.github.io/NodeCopier/sizing/) explains the settings, and [troubleshooting](https://metarpc.github.io/NodeCopier/troubleshooting/) covers rejected trades and uncertain outcomes.
 
 - [Watch the recorded copier troubleshooting walkthrough](https://mrpc.pro/tutorials/console/copier-troubleshooting?utm_source=github&utm_medium=referral&utm_campaign=sdk_guides_nov12&utm_content=nodecopier) — a real demo rejection, corrected volume, and verified opening/closing. This video uses the control panel; use this SDK's recipes for code.
