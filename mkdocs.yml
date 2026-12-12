@@ -59,6 +59,9 @@ nav:
       - API reference: reference.md
       - cTrader and TradeLocker: providers.md
       - Position sizing: sizing.md
+      - Symbol preflight: symbol-preflight.md
+      - Símbolos (Español): symbol-preflight-es.md
+      - Símbolos (Português): symbol-preflight-pt.md
       - Trade logs: logs.md
   - Operate:
       - Troubleshooting: troubleshooting.md

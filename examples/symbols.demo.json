@@ -1,0 +1,4 @@
+{
+  "master": ["EURUSD", "GBPUSD", "USDJPY", "XAUUSD"],
+  "follower": ["EURUSD", "EURUSD.a", "GBPUSD.a", "USDJPY", "GOLD"]
+}
